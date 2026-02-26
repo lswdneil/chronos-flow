@@ -1,0 +1,7 @@
+{
+  "name": "Chronos Flow",
+  "description": "A digital wellbeing dashboard that visualizes your app usage as an immersive time flow, with AI-powered insights to help you reclaim your focus.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
